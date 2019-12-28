@@ -9,6 +9,12 @@ Easy economy API without Vault :D
 - Fully configurable messages.
 - Set custom start balance for two wallets (balance for everyone new player) in config file.
 
+### Available messages localizations
+- [English](https://github.com/SoKnight/PEconomy/blob/master/messages_en.yml) (Default)
+- [Russian](https://github.com/SoKnight/PEconomy/blob/master/messages_ru.yml)
+
+You can install it by rename _messages_ru.yml_ (for example) to _messages_en.yml_ in plugin folder. I add multi-locales support in next updates.
+
 See API usage [here](https://github.com/SoKnight/PEconomy/wiki/API-usage).
 
 See command and permissions [here](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions).
