@@ -17,9 +17,9 @@ Now you can use only Maven for import PEconomy.
 `<dependencies>
     <!-- PEconomy API -->
     <dependency>
-    	<groupId>ru.soknight</groupId>
-    	<artifactId>peconomy</artifactId>
-    	<version>1.0.0</version>
+        <groupId>ru.soknight</groupId>
+        <artifactId>peconomy</artifactId>
+        <version>1.0.0</version>
     </dependency>
 </dependencies>`
 3) Save your _pom.yml_ and wait while PEconomy downloading.
