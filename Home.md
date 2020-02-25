@@ -13,7 +13,7 @@ Easy economy API without Vault :D
 - [English](https://github.com/SoKnight/PEconomy/blob/master/messages_en.yml) (Default)
 - [Russian](https://github.com/SoKnight/PEconomy/blob/master/messages_ru.yml)
 
-You can install it by rename _messages_ru.yml_ (for example) to _messages_en.yml_ in plugin folder. I add multi-locales support in next updates.
+You can change localization in your config.yml (messages -> locale)
 
 See API usage [here](https://github.com/SoKnight/PEconomy/wiki/API-usage).
 
