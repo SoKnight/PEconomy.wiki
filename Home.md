@@ -10,8 +10,8 @@ Easy economy API without Vault :D
 - Set custom start balance for two wallets (balance for everyone new player) in config file.
 
 ### Available messages localizations
-- [English](https://github.com/SoKnight/PEconomy/blob/master/messages_en.yml) (Default)
-- [Russian](https://github.com/SoKnight/PEconomy/blob/master/messages_ru.yml)
+- [English](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/messages_en.yml) (Default)
+- [Russian](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/messages_ru.yml)
 
 You can change localization in your config.yml (messages -> locale)
 
