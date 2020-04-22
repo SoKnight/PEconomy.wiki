@@ -15,6 +15,7 @@
 - Russian ([RU](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/locales/messages_ru.yml))
 
 Write me in `issues` if you can translate my plugin to other languages.
+
 You can change messages localization to other available in your `config.yml` after first plugin loading:
 ```yaml
 # Configuration of messages
@@ -24,6 +25,7 @@ messages:
 ```
 
 See plugin installation guide [here](https://github.com/SoKnight/PEconomy/wiki/Installation).
+
 See commands and permissions [here](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions).
 
 You are plugins developer? See [use as dependency tutorial](https://github.com/SoKnight/PEconomy/wiki/Developing).
