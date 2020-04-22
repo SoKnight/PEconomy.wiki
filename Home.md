@@ -1,22 +1,29 @@
-Welcome to the PEconomy wiki!
-
-Easy economy API without Vault :D
+# Easy economy API with more features
 
 ### Features
-- Manage players balances with two wallets: dollars and euro.
-- Manage it with commands in the game and using my API in your plugin.
-- Use SQLite or MySQL (second not tested) database.
-- Fully configurable messages.
-- Set custom start balance for two wallets (balance for everyone new player) in config file.
+- Unlimited currencies amount with manual configuration for everyone
+- Management players wallets with `add`, `set`, `reset` and `take` commands
+- Management players wallets from your plugin with [PEconomy API](https://github.com/SoKnight/PEconomy/wiki/API)
+- [Transactions API](https://github.com/SoKnight/PEconomy/wiki/Transactions) allows you to see transactions history of everyone wallet owner and see manual information for everyone transaction by her unique ID
+- Plugin uses fast ORMLite DBMS for working with SQLite and MySQL databases
+- Fully configurable messages and prepared English and Russian localizations
+- Plugin hooks into Vault as economy provider
+- Useful [placeholders](https://github.com/SoKnight/PEconomy/wiki/Placeholders) for PlaceholdersAPI
 
-### Available messages localizations
-- [English](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/messages_en.yml) (Default)
-- [Russian](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/messages_ru.yml)
+## Available messages localizations
+- English ([US](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/locales/messages_en.yml))
+- Russian ([RU](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/locales/messages_ru.yml))
 
-You can change localization in your config.yml (messages -> locale)
+Write me in `issues` if you can translate my plugin to other languages.
+You can change messages localization to other available in your `config.yml` after first plugin loading:
+```yaml
+# Configuration of messages
+messages:
+    # Messages localization, available: [en, ru]
+    locale: en
+```
 
-See API usage [here](https://github.com/SoKnight/PEconomy/wiki/API-usage).
+See plugin installation guide [here](https://github.com/SoKnight/PEconomy/wiki/Installation).
+See commands and permissions [here](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions).
 
-See command and permissions [here](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions).
-
-If you want use placeholders, see available placeholders [here](https://github.com/SoKnight/PEconomy/wiki/Placeholders-for-PAPI).
+You are plugins developer? See [use as dependency tutorial](https://github.com/SoKnight/PEconomy/wiki/Developing).
