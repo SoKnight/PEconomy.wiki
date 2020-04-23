@@ -4,7 +4,7 @@
 - Unlimited currencies amount with manual configuration for everyone
 - Management players wallets with `add`, `set`, `reset` and `take` commands
 - Management players wallets from your plugin with [PEconomy API](https://github.com/SoKnight/PEconomy/wiki/API)
-- [Transactions API](https://github.com/SoKnight/PEconomy/wiki/Transactions) allows you to see transactions history of everyone wallet owner and see manual information for everyone transaction by her unique ID
+- Transactions API allows you to see transactions history of everyone wallet owner and see manual information for everyone transaction by her unique ID
 - Plugin uses fast ORMLite DBMS for working with SQLite and MySQL databases
 - Fully configurable messages and prepared English and Russian localizations
 - Plugin hooks into Vault as economy provider
