@@ -1,4 +1,3 @@
-# Development
 Here you can see tutorial about preparing to plugin developing with usage of my PEconomy plugin.
 
 I use only Maven and don't know how to use Gradle, sorry.
