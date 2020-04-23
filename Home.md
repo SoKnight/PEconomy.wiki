@@ -28,4 +28,4 @@ See plugin installation guide [here](https://github.com/SoKnight/PEconomy/wiki/I
 
 See commands and permissions [here](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions).
 
-You are plugins developer? See [use as dependency tutorial](https://github.com/SoKnight/PEconomy/wiki/Developing).
+You are plugins developer? See [development page](https://github.com/SoKnight/PEconomy/wiki/Development).
