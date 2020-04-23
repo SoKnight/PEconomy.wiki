@@ -1,6 +1,6 @@
 # Easy economy API with more features
 
-### Features
+## Features
 - Unlimited currencies amount with manual configuration for everyone
 - Management players wallets with `add`, `set`, `reset` and `take` commands
 - Management players wallets from your plugin with [PEconomy API](https://github.com/SoKnight/PEconomy/wiki/API)
