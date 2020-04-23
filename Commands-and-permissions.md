@@ -13,7 +13,7 @@ Here you can see all available commands and permissions for them.
 - `/peco reload` - Reload configurations.
 
 ## Permissions
-Permissions is not formatted, sorry
+Permissions is not formatted, sorry :(
 ```yaml
   # Allows to see /peco help page
   peco.command.help:
