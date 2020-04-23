@@ -15,5 +15,5 @@ Here you can see PEconomy installation as plugin guide. If you are server admin 
 1) Download sources: `git clone https://github.com/SoKnight/PEconomy.git peconomy`
 2) Move into sources directory: `cd peconomy`
 3) Compile sources: `mvn clean install`
-4) Open `peconomy/target` and copy `peconomy-1.0.8.jar` into your server `plugins` folder
+4) Open `peconomy/target` and copy `peconomy-2.0.0.jar` into your server `plugins` folder
 5) Restart your server
