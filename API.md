@@ -150,4 +150,19 @@ public class PEcoAPI {
 	 * @return Transaction's ID from database (may be null if saving will be failed)
 	 */
 	public Integer saveTransaction(Transaction transaction);
+
+        /**
+	 * Gets currency instance by ID if requested currency has been initialized by PEconomy
+	 * @param id - Target currency's ID
+	 * @return Exist currency instance or null if currency with this ID has not been initialized
+	 */
+	public CurrencyInstance getCurrencyByID(String id);
+	
+	/**
+	 * Checks if currency instance with specified ID is initialized by PEconomy or not
+	 * @param id - Target currency's ID
+	 * @return 'true' if this currency instance initialized or 'false' if not
+	 */
+	public boolean isCurrencyInitialized(String id);
+}
 ```
