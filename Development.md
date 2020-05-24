@@ -8,8 +8,12 @@ Firstly you must add PEconomy repository into your `pom.xml`:
     <repositories>
         <!-- ... Your other repositories ... -->
         <repository>
-            <id>PEconomy-mvn-repo</id>
-            <url>https://raw.github.com/SoKnight/PEconomy/tree/mvn-repo/</url>
+            <id>SKLibrary-mvn-repo</id>
+            <url>https://github.com/SoKnight/SKLibrary/raw/mvn-repo/</url>
+            <snapshots>
+                <enabled>true</enabled>
+                <updatePolicy>always</updatePolicy>
+            </snapshots>
         </repository>
     </repositories>
 ```
