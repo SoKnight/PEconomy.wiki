@@ -26,7 +26,7 @@ public class YourMainPluginClass extends JavaPlugin {
             
             // We need PEconomy and if it's not initialized we just disable this plugin
             Bukkit.getPluginManager().disablePlugin(this);
-	    // And return this method
+            // And return this method
             return;
         }
         
