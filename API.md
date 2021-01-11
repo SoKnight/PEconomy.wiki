@@ -13,44 +13,44 @@ import ru.soknight.peconomy.database.model.WalletModel;
 
 public class YourMainPluginClass extends JavaPlugin {
 
-	@Override
-	public void onEnable() {
+    @Override
+    public void onEnable() {
+        
+        // Getting API instance
+        PEcoAPI api = PEconomy.getAPI();
 		
-		// Getting API instance
-		PEcoAPI api = PEconomy.getAPI();
-		
-		// Checks if this instance is null or not
-		if(api == null) {
-			// If it's null then PEconomy is not initialized
-			getLogger().severe("PEconomy is not initialized.");
-			
-			// We need PEconomy and if it's not initialized we just disable this plugin
-			Bukkit.getPluginManager().disablePlugin(this);
-			// And return this method
-			return;
-		}
-		
-		// If API instance exist and PEconomy is initialized, we can use it
-		// For example add amount to player's wallet
-					
-		WalletModel wallet = api.addAmount("NiceBoy", "dollars", 1000f);
-					
-		// We adds 1000 dollars to NiceBoy's wallet and gets new wallet instance
-		// After any transaction we must update wallet object in the database:
-					
-		api.updateWallet(wallet);
-					
-		// Okay, now we can check player's balance:
-		float balance = api.getAmount("NiceBoy", "dollars");
-					
-		// We can format balance correctly (to x,xx format):
-		String formatted = AmountFormatter.format(balance);
-		
-		// And finally display this balance:
-		getLogger().info("NiceBoy's balance is " + formatted);
-		
-	}
-	
+        // Checks if this instance is null or not
+        if(api == null) {
+            // If it's null then PEconomy is not initialized
+            getLogger().severe("PEconomy is not initialized.");
+            
+            // We need PEconomy and if it's not initialized we just disable this plugin
+            Bukkit.getPluginManager().disablePlugin(this);
+	    // And return this method
+            return;
+        }
+        
+        // If API instance exist and PEconomy is initialized, we can use it
+        // For example add amount to player's wallet
+        
+        WalletModel wallet = api.addAmount("NiceBoy", "dollars", 1000f);
+        
+        // We adds 1000 dollars to NiceBoy's wallet and gets new wallet instance
+        // After any transaction we must update wallet object in the database:
+        
+        api.updateWallet(wallet);
+        
+        // Okay, now we can check player's balance:
+        float balance = api.getAmount("NiceBoy", "dollars");
+        
+        // We can format balance correctly (to x,xx format):
+        String formatted = AmountFormatter.format(balance);
+        
+        // And finally display this balance:
+        getLogger().info("NiceBoy's balance is " + formatted);
+        
+    }
+    
 }
 ```
 ## API methods
