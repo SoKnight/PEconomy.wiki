@@ -8,9 +8,9 @@ Firstly you must add PEconomy repository into your `pom.xml`:
     <repositories>
         <!-- ... Your other repositories ... -->
         <repository>
-	    <id>jitpack.io</id>
-	    <url>https://jitpack.io</url>
-	</repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
     </repositories>
 ```
 After that just add dependency:
