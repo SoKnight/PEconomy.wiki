@@ -8,8 +8,8 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 import ru.soknight.peconomy.PEcoAPI;
 import ru.soknight.peconomy.PEconomy;
-import ru.soknight.peconomy.command.tool.AmountFormatter;
-import ru.soknight.peconomy.database.Wallet;
+import ru.soknight.peconomy.util.AmountFormatter;
+import ru.soknight.peconomy.database.model.WalletModel;
 
 public class YourMainPluginClass extends JavaPlugin {
 
@@ -33,7 +33,7 @@ public class YourMainPluginClass extends JavaPlugin {
 		// If API instance exist and PEconomy is initialized, we can use it
 		// For example add amount to player's wallet
 					
-		Wallet wallet = api.addAmount("NiceBoy", "dollars", 1000f);
+		WalletModel wallet = api.addAmount("NiceBoy", "dollars", 1000f);
 					
 		// We adds 1000 dollars to NiceBoy's wallet and gets new wallet instance
 		// After any transaction we must update wallet object in the database:
@@ -57,112 +57,163 @@ public class YourMainPluginClass extends JavaPlugin {
 Here use can see all methods in API instance.
 ```java
 public class PEcoAPI {
-	
-	/**
-	 * Gets total count of wallets in the database
-	 * @return Total count of wallets
-	 */
-	public int getWalletsCount();
-	
-	/**
-	 * Checks if specified player is {@link Wallet} owner
-	 * @param player - Name of player to check
-	 * @return True if player has wallet or false if not
-	 */
-	public boolean hasWallet(String player);
-	
-	/**
-	 * Gets player's wallet from the database if it's exists
-	 * @param player - The potential owner of wallet
-	 * @return Exist player's wallet or null if it's not exist
-	 */
-	public Wallet getWallet(String player);
-	
-	/**
-	 * Updates player's wallet in the database
-	 * @param wallet - Player's wallet which will be updated in the database
-	 */
-	public void updateWallet(Wallet wallet);
-	
-	/**
-	 * Adds amount of specified currency to player's balance
-	 * @param player - Name of target player
-	 * @param currency - Target currency's ID
-	 * @param amount - Amount of currency to add
-	 * @return
-	 * @return Player's {@link Wallet} after transaction (may be null)
-	 */
-	public Wallet addAmount(String player, String currency, float amount);
-	
-	/**
-	 * Gets amount of specified currency on the player's balance
-	 * @param player - Name of target player
-	 * @param currency - Target currency's ID
-	 * @return Amount of specified currency on the balance
-	 */
-	public float getAmount(String player, String currency);
-	
-	/**
-	 * Checks if specified amount is on player's balance
-	 * @param player - Name of player to check
-	 * @param currency - Target currency's ID
-	 * @param amount - Amount of currency to check
-	 * @return True if player has this amount on him balance or false if not
-	 */
-	public boolean hasAmount(String player, String currency, float amount);
-	
-	/**
-	 * Sets specified amount of currency on the player's balance
-	 * @param player - Name of target player
-	 * @param currency - Target currency's ID
-	 * @param amount - New amount of this currency
-	 * @return Player's {@link Wallet} after transaction (may be null)
-	 */
-	public Wallet setAmount(String player, String currency, float amount);
-	
-	/**
-	 * Nullifies currency's balance in the player's wallet
-	 * @param player - Name of target player
-	 * @param currency - Target currency's ID
-	 * @return Player's {@link Wallet} after transaction (may be null)
-	 */
-	public Wallet resetAmount(String player, String currency);
-	
-	/**
-	 * Taking specified amount of currency from player's balance
-	 * @param player - Name of target player
-	 * @param currency - Target currency's ID
-	 * @param amount - Amount of currency to take
-	 * @return Player's {@link Wallet} after transaction (may be null)
-	 */
-	public Wallet takeAmount(String player, String currency, float amount);
-	
-	/**
-	 * Gets economy transaction by ID if it has been completed
-	 * @param id - Transaction's ID
-	 * @return Exist transaction object or null if transaction with this ID cannot be found
-	 */
-	public Transaction getTransaction(int id);
+    
+    private final DatabaseManager databaseManager;
+    private final CurrenciesManager currenciesManager;
+    
+    /**
+     * Gets total count of wallets in the database
+     * @return Total count of wallets
+     */
+    public long getWalletsCount() {
+        return databaseManager.getWalletsCount().join();
+    }
+    
+    /**
+     * Checks if specified player is {@link WalletModel} owner
+     * @param player - Name of player to check
+     * @return True if player has wallet or false if not
+     */
+    public boolean hasWallet(String player) {
+        return databaseManager.hasWallet(player).join();
+    }
+    
+    /**
+     * Gets player's wallet from the database if it's exists
+     * @param player - The potential owner of wallet
+     * @return Exist player's wallet or null if it's not exist
+     */
+    public WalletModel getWallet(String player) {
+        return databaseManager.getWallet(player).join();
+    }
+    
+    /**
+     * Updates player's wallet in the database
+     * @param wallet - Player's wallet which will be updated in the database
+     */
+    public void updateWallet(WalletModel wallet) {
+        databaseManager.saveWallet(wallet);
+    }
+    
+    /**
+     * Adds amount of specified currency to player's balance
+     * @param player - Name of target player
+     * @param currency - Target currency's ID
+     * @param amount - Amount of currency to add
+     * @return
+     * @return Player's {@link WalletModel} after transaction (may be null)
+     */
+    public WalletModel addAmount(String player, String currency, float amount) {
+        WalletModel wallet = getWallet(player);
+        if(wallet == null) return null;
+        
+        wallet.addAmount(currency, amount);
+        return wallet;
+    }
+    
+    /**
+     * Gets amount of specified currency on the player's balance
+     * @param player - Name of target player
+     * @param currency - Target currency's ID
+     * @return Amount of specified currency on the balance
+     */
+    public float getAmount(String player, String currency) {
+        WalletModel wallet = getWallet(player);
+        
+        return wallet == null ? 0F : wallet.getAmount(currency);
+    }
+    
+    /**
+     * Checks if specified amount is on player's balance
+     * @param player - Name of player to check
+     * @param currency - Target currency's ID
+     * @param amount - Amount of currency to check
+     * @return True if player has this amount on him balance or false if not
+     */
+    public boolean hasAmount(String player, String currency, float amount) {
+        WalletModel wallet = getWallet(player);
+        
+        return wallet == null ? false : wallet.hasAmount(currency, amount);
+    }
+    
+    /**
+     * Sets specified amount of currency on the player's balance
+     * @param player - Name of target player
+     * @param currency - Target currency's ID
+     * @param amount - New amount of this currency
+     * @return Player's {@link WalletModel} after transaction (may be null)
+     */
+    public WalletModel setAmount(String player, String currency, float amount) {
+        WalletModel wallet = getWallet(player);
+        if(wallet == null) return null;
+        
+        wallet.addAmount(currency, amount);
+        return wallet;
+    }
+    
+    /**
+     * Nullifies currency's balance in the player's wallet
+     * @param player - Name of target player
+     * @param currency - Target currency's ID
+     * @return Player's {@link WalletModel} after transaction (may be null)
+     */
+    public WalletModel resetAmount(String player, String currency) {
+        WalletModel wallet = getWallet(player);
+        if(wallet == null) return null;
+        
+        wallet.resetWallet(currency);
+        return wallet;
+    }
+    
+    /**
+     * Taking specified amount of currency from player's balance
+     * @param player - Name of target player
+     * @param currency - Target currency's ID
+     * @param amount - Amount of currency to take
+     * @return Player's {@link WalletModel} after transaction (may be null)
+     */
+    public WalletModel takeAmount(String player, String currency, float amount) {
+        WalletModel wallet = getWallet(player);
+        if(wallet == null) return null;
+        
+        wallet.takeAmount(currency, amount);
+        return wallet;
+    }
+    
+    /**
+     * Gets economy transaction by ID if it has been completed
+     * @param id - Transaction's ID
+     * @return Exist transaction object or null if transaction with this ID cannot be found
+     */
+    public TransactionModel getTransaction(int id) {
+        return databaseManager.getTransactionByID(id).join();
+    }
 
-	/**
-	 * Saves transaction and gets her ID which will be set by database manager
-	 * @param transaction - Transaction to save
-	 * @return Transaction's ID from database (may be null if saving will be failed)
-	 */
-	public Integer saveTransaction(Transaction transaction);
-
-        /**
-	 * Gets currency instance by ID if requested currency has been initialized by PEconomy
-	 * @param id - Target currency's ID
-	 * @return Exist currency instance or null if currency with this ID has not been initialized
-	 */
-	public CurrencyInstance getCurrencyByID(String id);
-	
-	/**
-	 * Checks if currency instance with specified ID is initialized by PEconomy or not
-	 * @param id - Target currency's ID
-	 * @return 'true' if this currency instance initialized or 'false' if not
-	 */
-	public boolean isCurrencyInitialized(String id);
+    /**
+     * Saves transaction and gets her ID which will be set by database manager
+     * @param transactionModel - Transaction to save
+     * @return Transaction's ID from database (may be null if saving will be failed)
+     */
+    public void saveTransaction(TransactionModel transactionModel) {
+        databaseManager.saveTransaction(transactionModel);
+    }
+    
+    /**
+     * Gets currency instance by ID if requested currency has been initialized by PEconomy
+     * @param id - Target currency's ID
+     * @return Exist currency instance or null if currency with this ID has not been initialized
+     */
+    public CurrencyInstance getCurrencyByID(String id) {
+        return currenciesManager.getCurrency(id);
+    }
+    
+    /**
+     * Checks if currency instance with specified ID is initialized by PEconomy or not
+     * @param id - Target currency's ID
+     * @return 'true' if this currency instance initialized or 'false' if not
+     */
+    public boolean isCurrencyInitialized(String id) {
+        return getCurrencyByID(id) != null;
+    }
 }
 ```
