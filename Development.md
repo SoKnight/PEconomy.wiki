@@ -8,13 +8,9 @@ Firstly you must add PEconomy repository into your `pom.xml`:
     <repositories>
         <!-- ... Your other repositories ... -->
         <repository>
-            <id>PEconomy-mvn-repo</id>
-            <url>https://github.com/SoKnight/PEconomy/raw/mvn-repo/</url>
-            <snapshots>
-                <enabled>true</enabled>
-                <updatePolicy>always</updatePolicy>
-            </snapshots>
-        </repository>
+	    <id>jitpack.io</id>
+	    <url>https://jitpack.io</url>
+	</repository>
     </repositories>
 ```
 After that just add dependency:
@@ -22,9 +18,9 @@ After that just add dependency:
     <dependencies>
         <!-- PEconomy -->
         <dependency>
-            <groupId>ru.soknight</groupId>
-            <artifactId>peconomy</artifactId>
-            <version>2.0.2</version>
+            <groupId>com.github.SoKnight</groupId>
+            <artifactId>PEconomy</artifactId>
+            <version>2.1.0</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
