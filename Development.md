@@ -20,7 +20,7 @@ After that just add dependency:
         <dependency>
             <groupId>com.github.SoKnight</groupId>
             <artifactId>PEconomy</artifactId>
-            <version>2.1.0</version>
+            <version>2.1.1</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
