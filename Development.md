@@ -1,3 +1,5 @@
+[![Release](https://jitpack.io/v/SoKnight/PEconomy.svg)](https://jitpack.io/#SoKnight/PEconomy)
+
 Here you can see tutorial about preparing to plugin developing with usage of my PEconomy plugin.
 
 I use only Maven and don't know how to use Gradle, sorry.
@@ -13,14 +15,14 @@ Firstly you must add PEconomy repository into your `pom.xml`:
         </repository>
     </repositories>
 ```
-After that just add dependency:
+After that just add dependency (**replace `TAG` to latest version (see above)**):
 ```xml
     <dependencies>
         <!-- PEconomy -->
         <dependency>
             <groupId>com.github.SoKnight</groupId>
             <artifactId>PEconomy</artifactId>
-            <version>2.1.1</version>
+            <version>TAG</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
