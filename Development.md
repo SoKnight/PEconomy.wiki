@@ -15,7 +15,7 @@ Firstly you must add PEconomy repository into your `pom.xml`:
         </repository>
     </repositories>
 ```
-After that just add dependency (**replace `TAG` to latest version (see above)**):
+After that just add dependency and replace `TAG` to latest version (see above):
 ```xml
     <dependencies>
         <!-- PEconomy -->
