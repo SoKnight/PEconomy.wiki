@@ -1,13 +1,13 @@
 ## Some notes
 **Firstly** you must add PEconomy into your project. If you use Maven, see [this page](https://github.com/SoKnight/PEconomy/wiki/Development), else you must import compiled `PEconomy.jar` into your project.
 
-All API methods located in `ru.soknight.peconomy.PEcoAPI`, but it's not static.. You need to get API instance from PEconomy main class, see example below.
+All API methods located in `ru.soknight.peconomy.PEconomyAPI`, but it's not static.. You need to get API instance from PEconomy main class, see example below.
 ```java
 import org.bukkit.Bukkit;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import ru.soknight.peconomy.PEconomyAPI;
 import ru.soknight.peconomy.PEconomy;
+import ru.soknight.peconomy.PEconomyAPI;
 import ru.soknight.peconomy.format.AmountFormatter;
 import ru.soknight.peconomy.database.model.WalletModel;
 
