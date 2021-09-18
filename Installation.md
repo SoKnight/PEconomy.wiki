@@ -1,7 +1,7 @@
 Here you can see PEconomy installation as plugin guide. If you are server admin then it's useful for you.
 
 ## Requirements
-1) You must use [Spigot](https://www.spigotmc.org/) or [Paper](https://papermc.io/) **1.13.X** and above, but plugin has been tested only on **1.17.1**.
+1) You must use [Spigot](https://www.spigotmc.org/) or [Paper](https://papermc.io/) **1.12.X** and above, but plugin has been tested only on **1.17.1**.
 2) You need to install [SKLibrary](https://github.com/SoKnight/SKLibrary/) on your server firstly.
 3) If you want use **PEconomy** with [Vault](https://www.spigotmc.org/resources/vault.34315/), you need to install it after installing. _(Optional)_
 4) Also you can install [PlaceholdersAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) to use PEconomy [placeholders](https://github.com/SoKnight/PEconomy/wiki/Placeholders).
