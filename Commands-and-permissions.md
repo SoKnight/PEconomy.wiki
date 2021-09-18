@@ -1,18 +1,36 @@
 Here you can see all available commands and permissions for them.
 
 ## Commands
-- `/peco help` - Display help page.
-- `/balance|bal|money [player]` - View balance of all currencies.
-- `/pay|transfer <player> <amount> <currency>` - Transfer money to other player.
-- `/peco add <player> <amount> <currency>` - Add amount to balance.
-- `/peco set <player> <amount> <currency>` - Change balance value.
-- `/peco reset <player> <currency>` - Nullify the balance.
-- `/peco take <player> <amount> <currency>` - Take amount from balance.
-- `/peco history [player] [page]` - View transactions history.
-- `/peco info <id>` - Display transaction info.
-- `/peco reload` - Reload configurations & currencies.
+| Command | Arguments | Description |
+|---|---|---|
+| `/balance` `/bal` `/money` | `[player]`  - a target player | View balance of player's wallet |
+| `/pay` `/transfer` | `<player>` - a payment receiver<br>`<amount>` - an amount to transfer<br>`<currency>` - an used currency ID | Transfer funds to other player's wallet |
+| `/peco help` | — | Display help page |
+| `/peco add` | `<player>` - a target player<br>`<amount>` - an amount to add<br>`<currency>` - an used currency ID | Add amount to player's wallet |
+| `/peco set` | `<player>` - a target player<br>`<amount>` - an amount to set<br>`<currency>` - an used currency ID | Change player's wallet balance |
+| `/peco reset` | `<player>` - a target player<br>`<currency>` - an used currency ID | Nullify player's wallet balance |
+| `/peco take` | `<player>` - a target player<br>`<amount>` - an amount to take<br>`<currency>` - an used currency ID | Take amount from player's wallet |
+| `/peco info` | `<id>` - a transaction ID | Display information about transaction |
+| `/peco history` | `[player]` - a target player<br>`[page]` - a page of history | Display last transactions history |
+| `/peco reload` | — | Reload plugin configurations |
 
 ## Permissions
+| Permission | Default | Description |
+|---|---|---|
+| `peco.command.balance` | **Everyone** | Allows to use `/balance` to view own wallet |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
 Permissions is not formatted, sorry :D
 ```yaml
   #  +------------+
