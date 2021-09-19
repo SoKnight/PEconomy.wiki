@@ -1,8 +1,8 @@
 Here you can see all available commands and permissions for them.
 
 ## Commands
-| Command | Arguments | Description |
-|---|----|---|
+| Command | Arguments        | Description |
+|---|---|---|
 | `/balance` `/bal` `/money` | `[player]`  - a target player | View balance of player's wallet |
 | `/pay` `/transfer` | `<player>` - a payment receiver<br>`<amount>` - an amount to transfer<br>`<currency>` - an used currency ID | Transfer funds to other player's wallet |
 | `/peco help` | **—** | Display help page |
