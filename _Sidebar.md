@@ -1,4 +1,4 @@
-![](https://i.imgur.com/HbuJZgd.png)
+![](https://github.com/SoKnight/PEconomy/blob/master/favicon.png)
 
 [**Home wiki page**](https://github.com/SoKnight/PEconomy/wiki)
 
