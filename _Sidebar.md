@@ -1,11 +1,10 @@
 ![](https://github.com/SoKnight/PEconomy/blob/master/favicon.png)
 
-[**Home wiki page**](https://github.com/SoKnight/PEconomy/wiki)
-
+[**Home WiKi page**](https://github.com/SoKnight/PEconomy/wiki)<br>
 [**Page on SpigotMC**](https://www.spigotmc.org/resources/peconomy.73827/)
 
 ## Getting started
-[Installation]() <br>
+[Installation]()
 
 ## Documentation
 [Configuration]()
