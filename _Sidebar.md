@@ -1,3 +1,5 @@
+![](https://i.imgur.com/HbuJZgd.png)
+
 [**Home wiki page**](https://github.com/SoKnight/PEconomy/wiki)
 
 [**Page on SpigotMC**](https://www.spigotmc.org/resources/peconomy.73827/)
