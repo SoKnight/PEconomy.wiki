@@ -1,4 +1,5 @@
-[**Home wiki page**](https://github.com/SoKnight/PEconomy/wiki) <br>
+[**Home wiki page**](https://github.com/SoKnight/PEconomy/wiki)
+
 [**Page on SpigotMC**](https://www.spigotmc.org/resources/peconomy.73827/)
 
 ## Getting started
