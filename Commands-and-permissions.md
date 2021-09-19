@@ -30,7 +30,7 @@ Here you can see all available commands and permissions for them.
 | `peco.command.info.other`    | **Operators** | `/peco info`    | Allows to see information about other player's transaction |
 | `peco.command.history`       | **Everyone**  | `/peco history` | Allows to see own transactions history |
 | `peco.command.history.other` | **Operators** | `/peco history` | Allows to see other player's transactions history |
-| `peco.command.convert`       | **Everyone**  | `/peco convert` | Allows to convert amount from one currency to other currency <br>on own wallet |
-| `peco.command.convert.other` | **Operators** | `/peco convert` | Allows to convert amount from one currency to other currency <br>on other player's wallet |
+| `peco.command.convert`       | **Everyone**  | `/peco convert` | Allows to convert amount from one currency to <br>other currency on own wallet |
+| `peco.command.convert.other` | **Operators** | `/peco convert` | Allows to convert amount from one currency to <br>other currency on other player's wallet |
 | `peco.command.reload`        | **Operators** | `/peco reload`  | Allows to reload plugin configurations |
 | `peco.transaction.sourcespy` | **Operators** | **—**           | Allows to see hidden by default transaction sources |
