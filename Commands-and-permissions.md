@@ -12,7 +12,7 @@ Here you can see all available commands and permissions for them.
 | `/peco take` | `<player>` - a target player<br>`<amount>` - an amount to take<br>`<currency>` - an used currency ID | Take amount from player's wallet |
 | `/peco info` | `<id>` - a transaction ID | Display information about transaction |
 | `/peco history` | `[player]` - a target player<br>`[page]` - a page of history | Display last transactions history |
-| `/peco convert` | `<amount>` - an amount to convert<br>`<from>` - an input currency ID<br>`<to>` - an output currency ID<br>`[player]` - a target player | Convert amount from input currency to output currency |
+| `/peco convert` | `<amount>` - an amount to convert<br>`<from>` - an input currency ID<br>`<to>` - an output currency ID<br>`[player]` - a target player | Convert amount from input currency <br>to output currency |
 | `/peco reload` | **—** | Reload plugin configurations |
 
 ## Permissions
