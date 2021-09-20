@@ -4,29 +4,29 @@
 [**Page on SpigotMC**](https://www.spigotmc.org/resources/peconomy.73827/)
 
 ## Getting started
-[Installation]()
+[Installation]
 
 ## Documentation
 Configuration 
-- [General config]()
-- [Language files]()
-- [Currencies]()
+- [General config]
+- [Language files]
+- [Currencies]
 
 Commands & Permissions
 - [Commands](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions#commands)
 - [Permissions](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions#permissions)
 
 Integration
-- [PAPI placeholders]()
-- [Vault economy]()
+- [PAPI placeholders](https://github.com/SoKnight/PEconomy/wiki/PAPI-placeholders)
+- [Vault economy]
 
 ## Developers
-[Installation]()
-- [Maven dependency]()
-- [Gradle dependency]()
-- [Built-in IDE tools]()
-  - [Intellij IDEA]()
-  - [Eclipse IDE]()
+[Installation]
+- [Maven dependency]
+- [Gradle dependency]
+- [Built-in IDE tools]
+  - [Intellij IDEA]
+  - [Eclipse IDE]
 
 [Documentation](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation)
 - [Introduction](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#introduction)
