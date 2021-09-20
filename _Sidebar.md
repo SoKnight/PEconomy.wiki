@@ -31,3 +31,5 @@ Integration
 - [Getting API instance](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#getting-api-instance)
 - [Usage of API methods](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#usage-of-api-methods)
 - [Custom banking implementation](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#custom-banking-implementation)
+
+_Good luck!_
