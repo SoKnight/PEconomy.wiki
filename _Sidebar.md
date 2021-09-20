@@ -7,14 +7,18 @@
 [Installation]()
 
 ## Documentation
-[Configuration]()
-- [Plugin config]()
-- [Localization]()
+Configuration
+- [General config]()
+- [Language files]()
 - [Currencies]()
 
-[Commands & Permissions](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions)
+Commands & Permissions
 - [Commands](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions#commands)
 - [Permissions](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions#permissions)
+
+Integration
+- [PAPI placeholders]()
+- [Vault economy]()
 
 ## Developers
 [Installation]()
