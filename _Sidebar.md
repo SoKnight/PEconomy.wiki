@@ -7,7 +7,7 @@
 [Installation]()
 
 ## Documentation
-Configuration
+Configuration 
 - [General config]()
 - [Language files]()
 - [Currencies]()
