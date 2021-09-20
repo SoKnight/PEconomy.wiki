@@ -21,12 +21,10 @@ Integration
 - [Vault economy]
 
 ## Developers
-[Installation]
-- [Maven dependency]
-- [Gradle dependency]
-- [Built-in IDE tools]
-  - [Intellij IDEA]
-  - [Eclipse IDE]
+[Installation](https://github.com/SoKnight/PEconomy/wiki/Project-dependency)
+- [Maven dependency](https://github.com/SoKnight/PEconomy/wiki/Project-dependency#maven-dependency)
+- [Gradle dependency](https://github.com/SoKnight/PEconomy/wiki/Project-dependency#gradle-dependency)
+- [Built-in IDE tools](https://github.com/SoKnight/PEconomy/wiki/Project-dependency#built-in-tools-in-your-ide)
 
 [Documentation](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation)
 - [Introduction](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#introduction)
