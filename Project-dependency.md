@@ -3,11 +3,11 @@ You need to add plugin dependency into your project to use plugin's API for you 
 You can use any way to got that: maven or gradle dependencies or built-in tools in your IDE.<br>
 All this methods are described below.
 
-[![Release](https://jitpack.io/v/SoKnight/PEconomy.svg)](https://jitpack.io/#SoKnight/PEconomy)
-
 - [Maven project](#maven-dependency)
 - [Gradle project](#gradle-dependency)
 - [Built-in tools](#built-in-tools-in-your-ide)
+
+[![Release](https://jitpack.io/v/SoKnight/PEconomy.svg)](https://jitpack.io/#SoKnight/PEconomy)
 
 ## Maven dependency
 1. Add the jitpack.io repository in the `pom.xml` in your maven project:
