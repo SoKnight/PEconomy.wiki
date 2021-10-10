@@ -2,9 +2,10 @@ Here you can see PEconomy installation as plugin guide. If you are server admin 
 
 ## Requirements
 1) Server software: [Spigot](https://www.spigotmc.org/) or [Paper](https://papermc.io/) or other fork **1.12.X** and newer.
-2) Required dependencies: 
+2) JVM version: **Java 8** and never from any vendor (Oracle, OpenJDK etc.)
+3) Required dependencies: 
    - [SKLibrary](https://github.com/SoKnight/SKLibrary/releases/latest)
-3) Optional dependencies:
+4) Optional dependencies:
    - [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) - if you want use plugin's placeholders [(more info)](https://github.com/SoKnight/PEconomy/wiki/PAPI-placeholders)
    - [Vault](https://github.com/MilkBowl/Vault) - PEconomy can provide Vault Economy service [(more info)](https://github.com/SoKnight/PEconomy/wiki/Vault-economy)
 
