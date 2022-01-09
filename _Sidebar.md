@@ -8,7 +8,7 @@
 
 ## Documentation
 Configuration 
-- [General config]
+- [General config](https://github.com/SoKnight/PEconomy/wiki/General-config)
 - [Language files]
 - [Currencies]
 
