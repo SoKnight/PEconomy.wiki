@@ -1,3 +1,6 @@
+[jitpackImg]: https://img.shields.io/jitpack/v/github/SoKnight/PEconomy?color=B440D1&label=Latest%20version&style=for-the-badge
+[jitpack]: https://jitpack.io/#me.soknight/peconomy
+
 ## Introduction
 You need to add plugin dependency into your project to use plugin's API for you purposes.<br>
 You can use any way to got that: maven or gradle dependencies or built-in tools in your IDE.<br>
@@ -7,7 +10,7 @@ All this methods are described below.
 - [Gradle project](#gradle-dependency)
 - [Built-in tools](#built-in-tools-in-your-ide)
 
-[![Release](https://jitpack.io/v/SoKnight/PEconomy.svg)](https://jitpack.io/#SoKnight/PEconomy)
+[![jitpackImg]][jitpack]
 
 ## Maven dependency
 1. Add the jitpack.io repository in the `pom.xml` in your maven project:
@@ -25,8 +28,8 @@ All this methods are described below.
     <dependencies>
         <!-- PEconomy -->
         <dependency>
-            <groupId>com.github.SoKnight</groupId>
-            <artifactId>PEconomy</artifactId>
+            <groupId>me.soknight</groupId>
+            <artifactId>peconomy</artifactId>
             <version>TAG</version>
             <scope>provided</scope>
         </dependency>
@@ -44,7 +47,7 @@ All this methods are described below.
 2. After that just add this dependency and replace the `TAG` to actual version (see the badge in [introduction](https://github.com/SoKnight/PEconomy/wiki/Development#introduction)):
 ```gradle
     dependencies {
-        implementation 'com.github.SoKnight:PEconomy:TAG'
+        implementation 'me.soknight:peconomy:TAG'
     }
 ```
 3. Done. Now you can learn the API documentation [here](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation).
