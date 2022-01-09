@@ -21,12 +21,12 @@ Integration
 - [Vault economy]
 
 ## Developers
-[Installation](https://github.com/SoKnight/PEconomy/wiki/Project-dependency)
+Installation
 - [Maven dependency](https://github.com/SoKnight/PEconomy/wiki/Project-dependency#maven-dependency)
 - [Gradle dependency](https://github.com/SoKnight/PEconomy/wiki/Project-dependency#gradle-dependency)
 - [Built-in IDE tools](https://github.com/SoKnight/PEconomy/wiki/Project-dependency#built-in-tools-in-your-ide)
 
-[Documentation](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation)
+Documentation
 - [Introduction](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#introduction)
 - [Getting API instance](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#getting-api-instance)
 - [Usage of API methods](https://github.com/SoKnight/PEconomy/wiki/Developer-documentation#usage-of-api-methods)
