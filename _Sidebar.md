@@ -18,7 +18,7 @@ Commands & Permissions
 
 Integration
 - [PAPI placeholders](https://github.com/SoKnight/PEconomy/wiki/PAPI-placeholders)
-- [Vault economy]
+- [Vault economy](https://github.com/SoKnight/PEconomy/wiki/Vault-economy)
 
 ## Developers
 Installation
