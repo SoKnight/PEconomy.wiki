@@ -9,8 +9,8 @@
 ## Documentation
 Configuration 
 - [General config](https://github.com/SoKnight/PEconomy/wiki/General-config)
-- [Language files]
-- [Currencies]
+- [Language files](https://github.com/SoKnight/PEconomy/wiki/Localization)
+- [Currencies](https://github.com/SoKnight/PEconomy/wiki/Currencies-config)
 
 Commands & Permissions
 - [Commands](https://github.com/SoKnight/PEconomy/wiki/Commands-and-permissions#commands)
