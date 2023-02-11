@@ -11,7 +11,7 @@
 [issuesImg]: https://img.shields.io/github/issues-raw/SoKnight/PEconomy.svg?color=B440D1&logo=github&logoColor=white&style=for-the-badge
 [issues]: https://github.com/SoKnight/PEconomy/issues
 
-> © 2022 [SoKnight' Software Ltd.][author]<br>
+> © 2023 [SoKnight' Software Ltd.][author]<br>
 > Thank you for using PEconomy!
 >
 > Report a bug or suggest an idea:
