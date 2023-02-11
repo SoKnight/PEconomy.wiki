@@ -8,7 +8,7 @@
 - Plugin uses fast ORMLite DBMS for working with SQLite and MySQL databases
 - Fully configurable messages and prepared English and Russian localizations
 - Plugin hooks into Vault as economy provider
-- Useful [placeholders](https://github.com/SoKnight/PEconomy/wiki/Placeholders) for PlaceholdersAPI
+- Useful [placeholders](https://github.com/SoKnight/PEconomy/wiki/PAPI-placeholders) for PlaceholdersAPI
 
 ## Available messages localizations
 - English ([US](https://github.com/SoKnight/PEconomy/blob/master/src/main/resources/locales/messages_en.yml))
